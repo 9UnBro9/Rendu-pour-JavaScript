@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <title>Sonic The Fighters : Mini-jeu</title>
+  </head>
+  <body class="fight">
+    <header>
+      <div class="top">
+        <button id="menu_button">
+          <img class="hamburger" src="Images/Hamburger_icon.svg.webp" />
+        </button>
+        <button id="theme">
+          <img class="lune" src="Images/lune.webp" />
+        </button>
+      </div>
+      <section>
+        <article class="haut">
+          <div class="logo">
+            <img src="Images/sonic-the-fighters-title.png" alt="" />
+          </div>
+        </article>
+      </section>
+    </header>
+    <main>
+      <div id="combat">
+        <h1>Sonic The Fighters : Mini-jeu</h1>
+        <br />
+        <div id="persos">
+          <div id="sonic">
+            <h3>Sonic</h3>
+            <img class="image_sonic" src="Images/sonic-pose.png" />
+            <br /><br />
+            <p class="vieSonic"></p>
+          </div>
+          <div id="center">
+            <button class="lancer" onclick="lancerCombat()">
+              Commencer le combat !
+            </button>
+            <h2 id="suivi">En attente du combat...</h2>
+          </div>
+          <div id="eggman">
+            <h3>Dr. Eggman</h3>
+            <img class="image_eggman" src="Images/eggman.png" />
+            <br /><br />
+            <p class="vieEggman"></p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <h1>Site réalisé par Adriano Martins-Baptista</h1>
+      <a href="https://github.com/9UnBro9">Mon Github</a>
+    </footer>
+    <div class="menu">
+      <h2>Menu</h2>
+      <br /><br /><br />
+      <div class="page">
+        <a href="index.html">Accueil</a>
+      </div>
+      <div class="page">
+        <a href="sonic1.html">Sonic The Hedgehog</a>
+      </div>
+      <div class="page">
+        <a href="fight.html">Sonic The Fighters : Mini-jeu</a>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
